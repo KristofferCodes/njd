@@ -1,0 +1,7 @@
+{
+  "PROD_BASE_URL": "https://turrugo-backend-q9fo.onrender.com/api/v1",
+  "DEV_BASE_URL": "https://turrugo-backend-q9fo.onrender.com/api/v1",
+  "IMAGE_BASE_URL": "https://your-image-cdn.com",
+  "DOJAH_APP_ID": "your_dojah_app_id",
+  "DOJAH_PUBLIC_KEY": "your_dojah_public_key"
+}
